@@ -1,0 +1,304 @@
+# مكتبة pybaseball للغة APL
+
+مكتبة pybaseball للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pybaseball`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل pybaseball
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد pybaseball
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `pybaseball`، فلازم تكون متسطبة:
+
+```
+pip install pybaseball
+```
+
+## الكلمات اللي بتضيفها
+
+**274 عنصراً عربياً** (الدوال: 230، الثوابت: 44).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_اج_ادجوستمينت_اج_ادجوستمينت` | `pybaseball.analysis.projections.marcels.age_adjustment.age_adjustment` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_بروجيكتيونس` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.projections` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_بريبروسيس_بيانات` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.preprocess_data` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_جلب_نوم_ريجريسيون_بت` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.get_num_regression_pt` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_سيسونال_متوسط` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.seasonal_average` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_صفّي_نون_ريبريسينتاتيف_بيانات` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.filter_non_representative_data` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_فاليدات_بيانات` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.validate_data` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_كومبوت_بلينج_وقت_بروجيكتيون` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.compute_playing_time_projection` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_كومبوت_معدل_بروجيكتيون` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.compute_rate_projection` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_متري_بروجيكتيون` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.metric_projection` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_أساس_مارسيلس_بروجيكتيونس_أساس_متري_بروجيكتيون_ديتيل` | `pybaseball.analysis.projections.marcels.marcels_base.MarcelsProjectionsBase.metric_projection_detail` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_باتينج_مارسيل_بروجيكتيونس_باتينج` | `pybaseball.analysis.projections.marcels.marcels_batting.MarcelProjectionsBatting` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_باتينج_مارسيل_بروجيكتيونس_باتينج_بريبروسيس_بيانات` | `pybaseball.analysis.projections.marcels.marcels_batting.MarcelProjectionsBatting.preprocess_data` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_باتينج_مارسيل_بروجيكتيونس_باتينج_صفّي_نون_ريبريسينتاتيف_بيانات` | `pybaseball.analysis.projections.marcels.marcels_batting.MarcelProjectionsBatting.filter_non_representative_data` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_بيتشينج_مارسيل_بروجيكتيونس_بيتشينج` | `pybaseball.analysis.projections.marcels.marcels_pitching.MarcelProjectionsPitching` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_بيتشينج_مارسيل_بروجيكتيونس_بيتشينج_بريبروسيس_بيانات` | `pybaseball.analysis.projections.marcels.marcels_pitching.MarcelProjectionsPitching.preprocess_data` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_بيتشينج_مارسيل_بروجيكتيونس_بيتشينج_جلب_نوم_ريجريسيون_بت` | `pybaseball.analysis.projections.marcels.marcels_pitching.MarcelProjectionsPitching.get_num_regression_pt` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_بيتشينج_مارسيل_بروجيكتيونس_بيتشينج_صفّي_نون_ريبريسينتاتيف_بيانات` | `pybaseball.analysis.projections.marcels.marcels_pitching.MarcelProjectionsPitching.filter_non_representative_data` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_باراميتيرس_باتيد_بال_كونستانتس` | `pybaseball.analysis.trajectories.batted_balls.parameters.BattedBallConstants` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_باراميتيرس_دراج_فورك_كويفيسينتس` | `pybaseball.analysis.trajectories.batted_balls.parameters.DragForceCoefficients` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_باراميتيرس_ليفت_فورك_كويفيسينتس` | `pybaseball.analysis.trajectories.batted_balls.parameters.LiftForceCoefficients` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_باراميتيرس_ينفيرونمينتال_باراميتيرس` | `pybaseball.analysis.trajectories.batted_balls.parameters.EnvironmentalParameters` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_باتيد_بال_تراجيكتوري` | `pybaseball.analysis.trajectories.batted_balls.calculator.BattedBallTrajectory` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_باتيد_بال_تراجيكتوري_تراجيكتوري_فون` | `pybaseball.analysis.trajectories.batted_balls.calculator.BattedBallTrajectory.trajectory_fun` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_باتيد_بال_تراجيكتوري_جلب_تراجيكتوري` | `pybaseball.analysis.trajectories.batted_balls.calculator.BattedBallTrajectory.get_trajectory` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_باتيد_بال_تراجيكتوري_س_فون` | `pybaseball.analysis.trajectories.batted_balls.calculator.BattedBallTrajectory.s_fun` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_باتيد_بال_تراجيكتوري_كد_فون` | `pybaseball.analysis.trajectories.batted_balls.calculator.BattedBallTrajectory.cd_fun` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_باتيد_بال_تراجيكتوري_كل_فون` | `pybaseball.analysis.trajectories.batted_balls.calculator.BattedBallTrajectory.cl_fun` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_باتيد_بال_تراجيكتوري_وميجا_فون` | `pybaseball.analysis.trajectories.batted_balls.calculator.BattedBallTrajectory.omega_fun` | دالة |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_وتيلس_ونيت_فيكتور` | `pybaseball.analysis.trajectories.utils.unit_vector` | دالة |
+| `بيباسيبال_بلوتينج_بلوت_ب_بروفيل` | `pybaseball.plotting.plot_bb_profile` | دالة |
+| `بيباسيبال_بلوتينج_بلوت_تيمس` | `pybaseball.plotting.plot_teams` | دالة |
+| `بيباسيبال_بلوتينج_بلوت_ستاديوم` | `pybaseball.plotting.plot_stadium` | دالة |
+| `بيباسيبال_بلوتينج_بلوت_ستريك_زون` | `pybaseball.plotting.plot_strike_zone` | دالة |
+| `بيباسيبال_بلوتينج_ترانسفورم_كورديناتيس` | `pybaseball.plotting.transform_coordinates` | دالة |
+| `بيباسيبال_بلوتينج_سبريتشارت` | `pybaseball.plotting.spraychart` | دالة |
+| `بيباسيبال_تيم_ريسولتس_بروسيس_وين_ستريك` | `pybaseball.team_results.process_win_streak` | دالة |
+| `بيباسيبال_تيم_ريسولتس_جلب_تابل` | `pybaseball.team_results.get_table` | دالة |
+| `بيباسيبال_تيم_ريسولتس_جلب_ساوب` | `pybaseball.team_results.get_soup` | دالة |
+| `بيباسيبال_تيم_ريسولتس_ستشيدول_اند_ريكورد` | `pybaseball.team_results.schedule_and_record` | دالة |
+| `بيباسيبال_تيم_ريسولتس_ماك_نوميريك` | `pybaseball.team_results.make_numeric` | دالة |
+| `بيباسيبال_تيميد_لوكوب_تيم_يدس` | `pybaseball.teamid_lookup.team_ids` | دالة |
+| `بيباسيبال_تيميد_لوكوب_ملب_تيم_يد` | `pybaseball.teamid_lookup.mlb_team_id` | دالة |
+| `بيباسيبال_داتاساورسيس_بريف_B_ريف_سيسيون` | `pybaseball.datasources.bref.BRefSession` | دالة |
+| `بيباسيبال_داتاساورسيس_بريف_B_ريف_سيسيون_جلب` | `pybaseball.datasources.bref.BRefSession.get` | دالة |
+| `بيباسيبال_داتاساورسيس_ستاتكاست_جلب_ستاتكاست_بيانات_فروم_كسف` | `pybaseball.datasources.statcast.get_statcast_data_from_csv` | دالة |
+| `بيباسيبال_داتاساورسيس_ستاتكاست_جلب_ستاتكاست_بيانات_فروم_كسف_ورل` | `pybaseball.datasources.statcast.get_statcast_data_from_csv_url` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_بلير_رو_يد_فونك` | `pybaseball.datasources.fangraphs.player_row_id_func` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_تيم_رو_يد_فونك` | `pybaseball.datasources.fangraphs.team_row_id_func` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_باتينج_إحصاءات_تابل` | `pybaseball.datasources.fangraphs.FangraphsBattingStatsTable` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_باتينج_إحصاءات_تابل_ROW_ID_FUNC` | `pybaseball.datasources.fangraphs.FangraphsBattingStatsTable.ROW_ID_FUNC` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_باتينج_إحصاءات_تابل_فيتش` | `pybaseball.datasources.fangraphs.FangraphsBattingStatsTable.fetch` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل` | `pybaseball.datasources.fangraphs.FangraphsDataTable` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_فيتش` | `pybaseball.datasources.fangraphs.FangraphsDataTable.fetch` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيتشينج_إحصاءات_تابل` | `pybaseball.datasources.fangraphs.FangraphsPitchingStatsTable` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيتشينج_إحصاءات_تابل_ROW_ID_FUNC` | `pybaseball.datasources.fangraphs.FangraphsPitchingStatsTable.ROW_ID_FUNC` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيتشينج_إحصاءات_تابل_فيتش` | `pybaseball.datasources.fangraphs.FangraphsPitchingStatsTable.fetch` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_باتينج_بيانات_تابل` | `pybaseball.datasources.fangraphs.FangraphsTeamBattingDataTable` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_باتينج_بيانات_تابل_ROW_ID_FUNC` | `pybaseball.datasources.fangraphs.FangraphsTeamBattingDataTable.ROW_ID_FUNC` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_بيتشينج_بيانات_تابل` | `pybaseball.datasources.fangraphs.FangraphsTeamPitchingDataTable` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_بيتشينج_بيانات_تابل_ROW_ID_FUNC` | `pybaseball.datasources.fangraphs.FangraphsTeamPitchingDataTable.ROW_ID_FUNC` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_فيلدينج_بيانات_تابل` | `pybaseball.datasources.fangraphs.FangraphsTeamFieldingDataTable` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_فيلدينج_بيانات_تابل_ROW_ID_FUNC` | `pybaseball.datasources.fangraphs.FangraphsTeamFieldingDataTable.ROW_ID_FUNC` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_فيلدينج_إحصاءات_تابل` | `pybaseball.datasources.fangraphs.FangraphsFieldingStatsTable` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_فيلدينج_إحصاءات_تابل_ROW_ID_FUNC` | `pybaseball.datasources.fangraphs.FangraphsFieldingStatsTable.ROW_ID_FUNC` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_فيلدينج_إحصاءات_تابل_فيتش` | `pybaseball.datasources.fangraphs.FangraphsFieldingStatsTable.fetch` | دالة |
+| `بيباسيبال_داتاساورسيس_فانجرافس_يكستراكت_يد_فروم_رو` | `pybaseball.datasources.fangraphs.extract_id_from_row` | دالة |
+| `بيباسيبال_داتاساورسيس_هتمل_تابل_بروسيسور_HTML_تابل_بروسيسور` | `pybaseball.datasources.html_table_processor.HTMLTableProcessor` | دالة |
+| `بيباسيبال_داتاساورسيس_هتمل_تابل_بروسيسور_HTML_تابل_بروسيسور_جلب_تابولار_بيانات_فروم_خيارات` | `pybaseball.datasources.html_table_processor.HTMLTableProcessor.get_tabular_data_from_options` | دالة |
+| `بيباسيبال_داتاساورسيس_هتمل_تابل_بروسيسور_HTML_تابل_بروسيسور_جلب_تابولار_بيانات_فروم_هتمل` | `pybaseball.datasources.html_table_processor.HTMLTableProcessor.get_tabular_data_from_html` | دالة |
+| `بيباسيبال_داتاساورسيس_هتمل_تابل_بروسيسور_HTML_تابل_بروسيسور_جلب_تابولار_بيانات_فروم_ورل` | `pybaseball.datasources.html_table_processor.HTMLTableProcessor.get_tabular_data_from_url` | دالة |
+| `بيباسيبال_داتاساورسيس_هتمل_تابل_بروسيسور_HTML_تابل_بروسيسور_جلب_تابولار_بيانات_فروم_يليمينت` | `pybaseball.datasources.html_table_processor.HTMLTableProcessor.get_tabular_data_from_element` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_اجريجات_حسب_سيسون` | `pybaseball.datahelpers.postprocessing.aggregate_by_season` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_اوجمينت_لاهمان_باتينج` | `pybaseball.datahelpers.postprocessing.augment_lahman_batting` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_اوجمينت_لاهمان_بيتشينج` | `pybaseball.datahelpers.postprocessing.augment_lahman_pitching` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_تري_بارس` | `pybaseball.datahelpers.postprocessing.try_parse` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_تري_بارس_بيرسينتاج` | `pybaseball.datahelpers.postprocessing.try_parse_percentage` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_تري_بارس_داتافرام` | `pybaseball.datahelpers.postprocessing.try_parse_dataframe` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_تشيك_بيتوين_زيرو_واحد` | `pybaseball.datahelpers.postprocessing.check_between_zero_one` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_تشيك_جريتير_زيرو` | `pybaseball.datahelpers.postprocessing.check_greater_zero` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_تشيك_هل_زيرو_واحد` | `pybaseball.datahelpers.postprocessing.check_is_zero_one` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_كولومنس_يكسيبت` | `pybaseball.datahelpers.postprocessing.columns_except` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_كوليسك_نولس` | `pybaseball.datahelpers.postprocessing.coalesce_nulls` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_كومبوت_با` | `pybaseball.datahelpers.postprocessing.compute_pa` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_كونفيرت_بيرسينتاجيس` | `pybaseball.datahelpers.postprocessing.convert_percentages` | دالة |
+| `بيباسيبال_داتاهيلبيرس_بوستبروسيسينج_كونفيرت_نوميريك` | `pybaseball.datahelpers.postprocessing.convert_numeric` | دالة |
+| `بيباسيبال_داتاهيلبيرس_ترانسفورم_جلب_اج` | `pybaseball.datahelpers.transform.get_age` | دالة |
+| `بيباسيبال_داتاهيلبيرس_ترانسفورم_جلب_بريماري_بوسيتيون` | `pybaseball.datahelpers.transform.get_primary_position` | دالة |
+| `بيباسيبال_داتاهيلبيرس_ستاتكاست_وتيلس_أضف_سبري_انجل` | `pybaseball.datahelpers.statcast_utils.add_spray_angle` | دالة |
+| `بيباسيبال_داتاهيلبيرس_سينجليتون_سينجليتون` | `pybaseball.datahelpers.singleton.Singleton` | دالة |
+| `بيباسيبال_داتاهيلبيرس_كولومن_مابير_باتينج_إحصاءات_كولومن_مابير` | `pybaseball.datahelpers.column_mapper.BattingStatsColumnMapper` | دالة |
+| `بيباسيبال_داتاهيلبيرس_كولومن_مابير_جينيريك_كولومن_مابير` | `pybaseball.datahelpers.column_mapper.GenericColumnMapper` | دالة |
+| `بيباسيبال_داتاهيلبيرس_كولومن_مابير_جينيريك_كولومن_مابير_طبّق` | `pybaseball.datahelpers.column_mapper.GenericColumnMapper.map` | دالة |
+| `بيباسيبال_داتاهيلبيرس_كولومن_مابير_جينيريك_كولومن_مابير_طبّق_قائمة` | `pybaseball.datahelpers.column_mapper.GenericColumnMapper.map_list` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_داتافرام_وتيلس_حمّل_دف` | `pybaseball.cache.dataframe_utils.load_df` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_داتافرام_وتيلس_ساف_دف` | `pybaseball.cache.dataframe_utils.save_df` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_اوتولود_ذاكرة_مؤقتة` | `pybaseball.cache.cache_config.autoload_cache` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد` | `pybaseball.cache.cache_config.CacheConfig` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد_ساف` | `pybaseball.cache.cache_config.CacheConfig.save` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد_ينابل` | `pybaseball.cache.cache_config.CacheConfig.enable` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_بورج` | `pybaseball.cache.cache.purge` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_دف_ذاكرة_مؤقتة` | `pybaseball.cache.cache.df_cache` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ديسابل` | `pybaseball.cache.cache.disable` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ريكورد_ذاكرة_مؤقتة_ريكورد` | `pybaseball.cache.cache_record.CacheRecord` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ريكورد_ذاكرة_مؤقتة_ريكورد_احذف` | `pybaseball.cache.cache_record.CacheRecord.delete` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ريكورد_ذاكرة_مؤقتة_ريكورد_حمّل_دف` | `pybaseball.cache.cache_record.CacheRecord.load_df` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ريكورد_ذاكرة_مؤقتة_ريكورد_ساف` | `pybaseball.cache.cache_record.CacheRecord.save` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ريكورد_ذاكرة_مؤقتة_ريكورد_ساف_دف` | `pybaseball.cache.cache_record.CacheRecord.save_df` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ريكورد_ذاكرة_مؤقتة_ريكورد_سوبورتس` | `pybaseball.cache.cache_record.CacheRecord.supports` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_فلوش` | `pybaseball.cache.cache.flush` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ينابل` | `pybaseball.cache.cache.enable` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_فونك_وتيلس_جلب_فونك_اسم` | `pybaseball.cache.func_utils.get_func_name` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ملف_وتيلس_احذف` | `pybaseball.cache.file_utils.remove` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ملف_وتيلس_حمّل_جسون` | `pybaseball.cache.file_utils.load_json` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ملف_وتيلس_ساف_جسونيفي` | `pybaseball.cache.file_utils.safe_jsonify` | دالة |
+| `بيباسيبال_ذاكرة_مؤقتة_ملف_وتيلس_مكدير` | `pybaseball.cache.file_utils.mkdir` | دالة |
+| `بيباسيبال_ريتروشيت_بارك_كوديس` | `pybaseball.retrosheet.park_codes` | دالة |
+| `بيباسيبال_ريتروشيت_ديفيسيون_سيريس_لوجس` | `pybaseball.retrosheet.division_series_logs` | دالة |
+| `بيباسيبال_ريتروشيت_روستيرس` | `pybaseball.retrosheet.rosters` | دالة |
+| `بيباسيبال_ريتروشيت_ستشيدوليس` | `pybaseball.retrosheet.schedules` | دالة |
+| `بيباسيبال_ريتروشيت_سيسون_جام_لوجس` | `pybaseball.retrosheet.season_game_logs` | دالة |
+| `بيباسيبال_ريتروشيت_كل_ستار_جام_لوجس` | `pybaseball.retrosheet.all_star_game_logs` | دالة |
+| `بيباسيبال_ريتروشيت_لكس_لوجس` | `pybaseball.retrosheet.lcs_logs` | دالة |
+| `بيباسيبال_ريتروشيت_ورلد_سيريس_لوجس` | `pybaseball.retrosheet.world_series_logs` | دالة |
+| `بيباسيبال_ريتروشيت_ويلد_كارد_لوجس` | `pybaseball.retrosheet.wild_card_logs` | دالة |
+| `بيباسيبال_ريتروشيت_يفينتس` | `pybaseball.retrosheet.events` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_ثري_كومب_متوسط` | `pybaseball.statcast_pitcher_spin.three_comp_average` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ترانسفيرس_سبين` | `pybaseball.statcast_pitcher_spin.find_transverse_spin` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ثيتا` | `pybaseball.statcast_pitcher_spin.find_theta` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ريليس_بوينت` | `pybaseball.statcast_pitcher_spin.find_release_point` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ريليس_فيلوسيتي_كومبونينتس` | `pybaseball.statcast_pitcher_spin.find_release_velocity_components` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ريليس_وقت` | `pybaseball.statcast_pitcher_spin.find_release_time` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_سبين_عامل` | `pybaseball.statcast_pitcher_spin.find_spin_factor` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_سبين_يفيسينسي` | `pybaseball.statcast_pitcher_spin.find_spin_efficiency` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_فليغت_وقت` | `pybaseball.statcast_pitcher_spin.find_flight_time` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_في` | `pybaseball.statcast_pitcher_spin.find_phi` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ليفت_كويفيسينت` | `pybaseball.statcast_pitcher_spin.find_lift_coefficient` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ماجنوس_اكسيليراتيون_ماجنيتود` | `pybaseball.statcast_pitcher_spin.find_magnus_acceleration_magnitude` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ماجنوس_ماجنيتود` | `pybaseball.statcast_pitcher_spin.find_magnus_magnitude` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_متوسط_دراج` | `pybaseball.statcast_pitcher_spin.find_average_drag` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_متوسط_فيلوسيتي` | `pybaseball.statcast_pitcher_spin.find_average_velocity` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_متوسط_فيلوسيتي_كومبونينتس` | `pybaseball.statcast_pitcher_spin.find_average_velocity_components` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_متوسط_ماجنوس_اكسيليراتيون` | `pybaseball.statcast_pitcher_spin.find_average_magnus_acceleration` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جد_ينتيرميديات_قيم` | `pybaseball.statcast_pitcher_spin.find_intermediate_values` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_ستاتكاست_بيتشير_سبين` | `pybaseball.statcast_pitcher_spin.statcast_pitcher_spin` | دالة |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_وقت_دوراتيون` | `pybaseball.statcast_pitcher_spin.time_duration` | دالة |
+| `بيباسيبال_ستاتكاست_رونينج_ستاتكاست_رونينج_سبليتس` | `pybaseball.statcast_running.statcast_running_splits` | دالة |
+| `بيباسيبال_ستاتكاست_رونينج_ستاتكاست_سبرينت_سبيد` | `pybaseball.statcast_running.statcast_sprint_speed` | دالة |
+| `بيباسيبال_ستاتكاست_فيلدينج_ستاتكاست_اوتس_ابوف_متوسط` | `pybaseball.statcast_fielding.statcast_outs_above_average` | دالة |
+| `بيباسيبال_ستاتكاست_فيلدينج_ستاتكاست_اوتفيلد_ديريكتيونال_وا` | `pybaseball.statcast_fielding.statcast_outfield_directional_oaa` | دالة |
+| `بيباسيبال_ستاتكاست_فيلدينج_ستاتكاست_اوتفيلد_كاتش_بروب` | `pybaseball.statcast_fielding.statcast_outfield_catch_prob` | دالة |
+| `بيباسيبال_ستاتكاست_فيلدينج_ستاتكاست_اوتفيلدير_جومب` | `pybaseball.statcast_fielding.statcast_outfielder_jump` | دالة |
+| `بيباسيبال_ستاتكاست_فيلدينج_ستاتكاست_كاتشير_بوبتيم` | `pybaseball.statcast_fielding.statcast_catcher_poptime` | دالة |
+| `بيباسيبال_ستاتكاست_فيلدينج_ستاتكاست_كاتشير_فرامينج` | `pybaseball.statcast_fielding.statcast_catcher_framing` | دالة |
+| `بيباسيبال_قسّم_إحصاءات_جلب_بلير_معلومات` | `pybaseball.split_stats.get_player_info` | دالة |
+| `بيباسيبال_قسّم_إحصاءات_جلب_سبليتس` | `pybaseball.split_stats.get_splits` | دالة |
+| `بيباسيبال_قسّم_إحصاءات_جلب_قسّم_ساوب` | `pybaseball.split_stats.get_split_soup` | دالة |
+| `بيباسيبال_لاهمان_ابيرانسيس` | `pybaseball.lahman.appearances` | دالة |
+| `بيباسيبال_لاهمان_اواردس_بليرس` | `pybaseball.lahman.awards_players` | دالة |
+| `بيباسيبال_لاهمان_اواردس_شار_بليرس` | `pybaseball.lahman.awards_share_players` | دالة |
+| `بيباسيبال_لاهمان_اواردس_شار_ماناجيرس` | `pybaseball.lahman.awards_share_managers` | دالة |
+| `بيباسيبال_لاهمان_اواردس_ماناجيرس` | `pybaseball.lahman.awards_managers` | دالة |
+| `بيباسيبال_لاهمان_باتينج` | `pybaseball.lahman.batting` | دالة |
+| `بيباسيبال_لاهمان_باتينج_بوست` | `pybaseball.lahman.batting_post` | دالة |
+| `بيباسيبال_لاهمان_باركس` | `pybaseball.lahman.parks` | دالة |
+| `بيباسيبال_لاهمان_بيتشينج` | `pybaseball.lahman.pitching` | دالة |
+| `بيباسيبال_لاهمان_بيتشينج_بوست` | `pybaseball.lahman.pitching_post` | دالة |
+| `بيباسيبال_لاهمان_بيوبل` | `pybaseball.lahman.people` | دالة |
+| `بيباسيبال_لاهمان_تيمس_فرانتشيسيس` | `pybaseball.lahman.teams_franchises` | دالة |
+| `بيباسيبال_لاهمان_تيمس_كور` | `pybaseball.lahman.teams_core` | دالة |
+| `بيباسيبال_لاهمان_تيمس_هالف` | `pybaseball.lahman.teams_half` | دالة |
+| `بيباسيبال_لاهمان_تيمس_وبستريم` | `pybaseball.lahman.teams_upstream` | دالة |
+| `بيباسيبال_لاهمان_جلب_لاهمان_اضمم` | `pybaseball.lahman.get_lahman_zip` | دالة |
+| `بيباسيبال_لاهمان_دونلود_لاهمان` | `pybaseball.lahman.download_lahman` | دالة |
+| `بيباسيبال_لاهمان_سالاريس` | `pybaseball.lahman.salaries` | دالة |
+| `بيباسيبال_لاهمان_ستشولس` | `pybaseball.lahman.schools` | دالة |
+| `بيباسيبال_لاهمان_سيريس_بوست` | `pybaseball.lahman.series_post` | دالة |
+| `بيباسيبال_لاهمان_فيلدينج` | `pybaseball.lahman.fielding` | دالة |
+| `بيباسيبال_لاهمان_فيلدينج_بوست` | `pybaseball.lahman.fielding_post` | دالة |
+| `بيباسيبال_لاهمان_فيلدينج_من` | `pybaseball.lahman.fielding_of` | دالة |
+| `بيباسيبال_لاهمان_فيلدينج_من_قسّم` | `pybaseball.lahman.fielding_of_split` | دالة |
+| `بيباسيبال_لاهمان_كل_ستار_فول` | `pybaseball.lahman.all_star_full` | دالة |
+| `بيباسيبال_لاهمان_كوليج_بلينج` | `pybaseball.lahman.college_playing` | دالة |
+| `بيباسيبال_لاهمان_ماستير` | `pybaseball.lahman.master` | دالة |
+| `بيباسيبال_لاهمان_ماناجيرس` | `pybaseball.lahman.managers` | دالة |
+| `بيباسيبال_لاهمان_ماناجيرس_هالف` | `pybaseball.lahman.managers_half` | دالة |
+| `بيباسيبال_لاهمان_هال_من_فام` | `pybaseball.lahman.hall_of_fame` | دالة |
+| `بيباسيبال_لاهمان_هوم_جاميس` | `pybaseball.lahman.home_games` | دالة |
+| `بيباسيبال_ليجوي_باتينج_إحصاءات_باتينج_إحصاءات_بريف` | `pybaseball.league_batting_stats.batting_stats_bref` | دالة |
+| `بيباسيبال_ليجوي_باتينج_إحصاءات_باتينج_إحصاءات_مدى` | `pybaseball.league_batting_stats.batting_stats_range` | دالة |
+| `بيباسيبال_ليجوي_باتينج_إحصاءات_بوار_بات` | `pybaseball.league_batting_stats.bwar_bat` | دالة |
+| `بيباسيبال_ليجوي_باتينج_إحصاءات_جلب_تابل` | `pybaseball.league_batting_stats.get_table` | دالة |
+| `بيباسيبال_ليجوي_باتينج_إحصاءات_جلب_ساوب` | `pybaseball.league_batting_stats.get_soup` | دالة |
+| `بيباسيبال_ليجوي_بيتشينج_إحصاءات_بوار_بيتش` | `pybaseball.league_pitching_stats.bwar_pitch` | دالة |
+| `بيباسيبال_ليجوي_بيتشينج_إحصاءات_بيتشينج_إحصاءات_بريف` | `pybaseball.league_pitching_stats.pitching_stats_bref` | دالة |
+| `بيباسيبال_ليجوي_بيتشينج_إحصاءات_بيتشينج_إحصاءات_مدى` | `pybaseball.league_pitching_stats.pitching_stats_range` | دالة |
+| `بيباسيبال_ليجوي_بيتشينج_إحصاءات_جلب_تابل` | `pybaseball.league_pitching_stats.get_table` | دالة |
+| `بيباسيبال_ليجوي_بيتشينج_إحصاءات_جلب_ساوب` | `pybaseball.league_pitching_stats.get_soup` | دالة |
+| `بيباسيبال_وتيلس_تاريخ_مدى` | `pybaseball.utils.date_range` | دالة |
+| `بيباسيبال_وتيلس_جلب_أول_سيسون` | `pybaseball.utils.get_first_season` | دالة |
+| `بيباسيبال_وتيلس_جلب_اضمم_ملف` | `pybaseball.utils.get_zip_file` | دالة |
+| `بيباسيبال_وتيلس_جلب_نص_ملف` | `pybaseball.utils.get_text_file` | دالة |
+| `بيباسيبال_وتيلس_سانيتيز_تاريخ_مدى` | `pybaseball.utils.sanitize_date_range` | دالة |
+| `بيباسيبال_وتيلس_سانيتيز_ستاتكاست_كولومنس` | `pybaseball.utils.sanitize_statcast_columns` | دالة |
+| `بيباسيبال_وتيلس_سانيتيز_ينبوت` | `pybaseball.utils.sanitize_input` | دالة |
+| `بيباسيبال_وتيلس_ستاتكاست_تاريخ_مدى` | `pybaseball.utils.statcast_date_range` | دالة |
+| `بيباسيبال_وتيلس_علم_يمبوتيد_بيانات` | `pybaseball.utils.flag_imputed_data` | دالة |
+| `بيباسيبال_وتيلس_فاليدات_داتيسترينج` | `pybaseball.utils.validate_datestring` | دالة |
+| `بيباسيبال_وتيلس_قسّم_ريكويست` | `pybaseball.utils.split_request` | دالة |
+| `بيباسيبال_وتيلس_نورم_بوسيتيونس` | `pybaseball.utils.norm_positions` | دالة |
+| `بيباسيبال_وتيلس_نورم_بيتش_كود` | `pybaseball.utils.norm_pitch_code` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_باتينج_بيانات_ينوم_فانجرافس_باتينج_إحصاءات` | `pybaseball.enums.fangraphs.batting_data_enum.FangraphsBattingStats` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_بوسيتيونس_فانجرافس_بوسيتيونس` | `pybaseball.enums.fangraphs.positions.FangraphsPositions` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_بيتشينج_بيانات_ينوم_فانجرافس_بيتشينج_إحصاءات` | `pybaseball.enums.fangraphs.pitching_data_enum.FangraphsPitchingStats` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_حالة_قائمة_فروم_نص` | `pybaseball.enums.fangraphs.stat_list_from_str` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_شهر_فانجرافس_شهر` | `pybaseball.enums.fangraphs.month.FangraphsMonth` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_فانجرافس_إحصاءات_أساس_حالة_قائمة_إلى_نص` | `pybaseball.enums.fangraphs.fangraphs_stats_base.stat_list_to_str` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_فانجرافس_إحصاءات_أساس_فانجرافس_إحصاءات_أساس` | `pybaseball.enums.fangraphs.fangraphs_stats_base.FangraphsStatsBase` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_فانجرافس_إحصاءات_أساس_فانجرافس_إحصاءات_أساس_ALL` | `pybaseball.enums.fangraphs.fangraphs_stats_base.FangraphsStatsBase.ALL` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_فانجرافس_إحصاءات_أساس_فانجرافس_إحصاءات_أساس_ريبلاك_كومون` | `pybaseball.enums.fangraphs.fangraphs_stats_base.FangraphsStatsBase.replace_common` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_فانجرافس_إحصاءات_أساس_فانجرافس_إحصاءات_أساس_نص_قائمة` | `pybaseball.enums.fangraphs.fangraphs_stats_base.FangraphsStatsBase.str_list` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_فانجرافس_إحصاءات_كاتيجوري_فانجرافس_إحصاءات_كاتيجوري` | `pybaseball.enums.fangraphs.fangraphs_stats_category.FangraphsStatsCategory` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_فيلدينج_بيانات_ينوم_فانجرافس_فيلدينج_إحصاءات` | `pybaseball.enums.fangraphs.fielding_data_enum.FangraphsFieldingStats` | دالة |
+| `بيباسيبال_ينومس_فانجرافس_ليجوي_فانجرافس_ليجوي` | `pybaseball.enums.fangraphs.league.FangraphsLeague` | دالة |
+| `بيباسيبال_ينومس_ينوم_أساس_ينوم_أساس` | `pybaseball.enums.enum_base.EnumBase` | دالة |
+| `بيباسيبال_ينومس_ينوم_أساس_ينوم_أساس_بارس` | `pybaseball.enums.enum_base.EnumBase.parse` | دالة |
+| `بيباسيبال_ينومس_ينوم_أساس_ينوم_أساس_ساف_بارس` | `pybaseball.enums.enum_base.EnumBase.safe_parse` | دالة |
+| `بيباسيبال_ينومس_ينوم_أساس_ينوم_أساس_ساف_بارس_حسب_قيمة` | `pybaseball.enums.enum_base.EnumBase.safe_parse_by_value` | دالة |
+| `بيباسيبال_ينومس_ينوم_أساس_ينوم_أساس_قيم` | `pybaseball.enums.enum_base.EnumBase.values` | دالة |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_باتينج_مارسيل_بروجيكتيونس_باتينج_NUM_ريجريسيون_بلينج_TIME` | `pybaseball.analysis.projections.marcels.marcels_batting.MarcelProjectionsBatting.NUM_REGRESSION_PLAYING_TIME` | ثابت |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_باتينج_مارسيل_بروجيكتيونس_باتينج_بلينج_TIME_كولومن` | `pybaseball.analysis.projections.marcels.marcels_batting.MarcelProjectionsBatting.PLAYING_TIME_COLUMN` | ثابت |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_باتينج_مارسيل_بروجيكتيونس_باتينج_ليجوي_AVG_PT` | `pybaseball.analysis.projections.marcels.marcels_batting.MarcelProjectionsBatting.LEAGUE_AVG_PT` | ثابت |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_بيتشينج_مارسيل_بروجيكتيونس_بيتشينج_بلينج_TIME_كولومن` | `pybaseball.analysis.projections.marcels.marcels_pitching.MarcelProjectionsPitching.PLAYING_TIME_COLUMN` | ثابت |
+| `بيباسيبال_اناليسيس_بروجيكتيونس_مارسيلس_مارسيلس_بيتشينج_مارسيل_بروجيكتيونس_بيتشينج_ليجوي_AVG_PT` | `pybaseball.analysis.projections.marcels.marcels_pitching.MarcelProjectionsPitching.LEAGUE_AVG_PT` | ثابت |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_باتيد_بالس_كالكولاتور_RPM_TO_RAD_SEC` | `pybaseball.analysis.trajectories.batted_balls.calculator.RPM_TO_RAD_SEC` | ثابت |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_وتيلس_RPM_TO_RAD_SEC` | `pybaseball.analysis.trajectories.utils.RPM_TO_RAD_SEC` | ثابت |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_ونيت_كونفيرسيونس_FT_TO_M` | `pybaseball.analysis.trajectories.unit_conversions.FT_TO_M` | ثابت |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_ونيت_كونفيرسيونس_KGM3_TO_LBFT3` | `pybaseball.analysis.trajectories.unit_conversions.KGM3_TO_LBFT3` | ثابت |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_ونيت_كونفيرسيونس_LBFT3_TO_KGM3` | `pybaseball.analysis.trajectories.unit_conversions.LBFT3_TO_KGM3` | ثابت |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_ونيت_كونفيرسيونس_MPH_TO_FTS` | `pybaseball.analysis.trajectories.unit_conversions.MPH_TO_FTS` | ثابت |
+| `بيباسيبال_اناليسيس_تراجيكتوريس_ونيت_كونفيرسيونس_RPM_TO_RAD_SEC` | `pybaseball.analysis.trajectories.unit_conversions.RPM_TO_RAD_SEC` | ثابت |
+| `بيباسيبال_بلوتينج_ستاديوم_SCALE` | `pybaseball.plotting.STADIUM_SCALE` | ثابت |
+| `بيباسيبال_تيميد_لوكوب_LOG_LEVEL` | `pybaseball.teamid_lookup.LOG_LEVEL` | ثابت |
+| `بيباسيبال_داتاساورسيس_ستاتكاست_ROOT_URL` | `pybaseball.datasources.statcast.ROOT_URL` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_MAX_AGE` | `pybaseball.datasources.fangraphs.MAX_AGE` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_MIN_AGE` | `pybaseball.datasources.fangraphs.MIN_AGE` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_باتينج_إحصاءات_تابل_ROW_ID_NAME` | `pybaseball.datasources.fangraphs.FangraphsBattingStatsTable.ROW_ID_NAME` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_DATA_CELLS_XPATH` | `pybaseball.datasources.fangraphs.FangraphsDataTable.DATA_CELLS_XPATH` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_DATA_ROWS_XPATH` | `pybaseball.datasources.fangraphs.FangraphsDataTable.DATA_ROWS_XPATH` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_QUERY_يندبوينت` | `pybaseball.datasources.fangraphs.FangraphsDataTable.QUERY_ENDPOINT` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_ROOT_URL` | `pybaseball.datasources.fangraphs.FangraphsDataTable.ROOT_URL` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_TABLE_CLASS` | `pybaseball.datasources.fangraphs.FangraphsDataTable.TABLE_CLASS` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_TEAM_DATA` | `pybaseball.datasources.fangraphs.FangraphsDataTable.TEAM_DATA` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيانات_تابل_هيدينجس_XPATH` | `pybaseball.datasources.fangraphs.FangraphsDataTable.HEADINGS_XPATH` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_بيتشينج_إحصاءات_تابل_ROW_ID_NAME` | `pybaseball.datasources.fangraphs.FangraphsPitchingStatsTable.ROW_ID_NAME` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_باتينج_بيانات_تابل_ROW_ID_NAME` | `pybaseball.datasources.fangraphs.FangraphsTeamBattingDataTable.ROW_ID_NAME` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_باتينج_بيانات_تابل_TEAM_DATA` | `pybaseball.datasources.fangraphs.FangraphsTeamBattingDataTable.TEAM_DATA` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_بيتشينج_بيانات_تابل_ROW_ID_NAME` | `pybaseball.datasources.fangraphs.FangraphsTeamPitchingDataTable.ROW_ID_NAME` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_بيتشينج_بيانات_تابل_TEAM_DATA` | `pybaseball.datasources.fangraphs.FangraphsTeamPitchingDataTable.TEAM_DATA` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_فيلدينج_بيانات_تابل_ROW_ID_NAME` | `pybaseball.datasources.fangraphs.FangraphsTeamFieldingDataTable.ROW_ID_NAME` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_تيم_فيلدينج_بيانات_تابل_TEAM_DATA` | `pybaseball.datasources.fangraphs.FangraphsTeamFieldingDataTable.TEAM_DATA` | ثابت |
+| `بيباسيبال_داتاساورسيس_فانجرافس_فانجرافس_فيلدينج_إحصاءات_تابل_ROW_ID_NAME` | `pybaseball.datasources.fangraphs.FangraphsFieldingStatsTable.ROW_ID_NAME` | ثابت |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد_CFG_فيلينام` | `pybaseball.cache.cache_config.CacheConfig.CFG_FILENAME` | ثابت |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد_افتراضي_CACHE_DIR` | `pybaseball.cache.cache_config.CacheConfig.DEFAULT_CACHE_DIR` | ثابت |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد_افتراضي_CACHE_TYPE` | `pybaseball.cache.cache_config.CacheConfig.DEFAULT_CACHE_TYPE` | ثابت |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد_افتراضي_يكسبيراتيون` | `pybaseball.cache.cache_config.CacheConfig.DEFAULT_EXPIRATION` | ثابت |
+| `بيباسيبال_ذاكرة_مؤقتة_ذاكرة_مؤقتة_إعداد_ذاكرة_مؤقتة_إعداد_بيباسيبال_CACHE_ENV` | `pybaseball.cache.cache_config.CacheConfig.PYBASEBALL_CACHE_ENV` | ثابت |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_K` | `pybaseball.statcast_pitcher_spin.K` | ثابت |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_Y_VALUE_AT_FINAL_ميسوريمينت` | `pybaseball.statcast_pitcher_spin.Y_VALUE_AT_FINAL_MEASUREMENT` | ثابت |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_جرافيتاتيونال_اكسيليراتيون` | `pybaseball.statcast_pitcher_spin.GRAVITATIONAL_ACCELERATION` | ثابت |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_ديستانك_FROM_HOME_TO_MOUND` | `pybaseball.statcast_pitcher_spin.DISTANCE_FROM_HOME_TO_MOUND` | ثابت |
+| `بيباسيبال_ستاتكاست_بيتشير_سبين_ديستانك_TO_PLATE_AT_فيلوسيتي_كابتور` | `pybaseball.statcast_pitcher_spin.DISTANCE_TO_PLATE_AT_VELOCITY_CAPTURE` | ثابت |
+| `بيباسيبال_وتيلس_DATE_فورمات` | `pybaseball.utils.DATE_FORMAT` | ثابت |

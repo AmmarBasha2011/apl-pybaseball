@@ -1,0 +1,20 @@
+{
+  "name": "pybaseball",
+  "package": "pybaseball",
+  "version": "1.0.0",
+  "title": "مكتبة pybaseball للغة APL",
+  "description": "مكتبة pybaseball للغة APL. كلمات عربية للغة APL تلف حزمة pybaseball.",
+  "entry": "pybaseball_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pybaseball"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pybaseball"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pybaseball"
+}
